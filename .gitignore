@@ -1,0 +1,34 @@
+# Competition data & generated artifacts (keep out of git and GitHub Pages!)
+data/
+outputs/
+checkpoints/
+submissions/
+logs/
+wandb/
+unsloth_compiled_cache/
+_unsloth_sentencepiece_temp/
+
+# Model weights & caches
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.ckpt
+
+# Python & uv virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local configs
+.env
+.DS_Store
+Thumbs.db
